@@ -1,1 +1,1 @@
-sdf
+Welcome to the Kaleidoscope wiki!
